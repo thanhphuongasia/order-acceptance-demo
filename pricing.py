@@ -1,7 +1,7 @@
 """Order pricing: VAT on an order and the cancellation fee."""
 from __future__ import annotations
 
-VAT_PERCENT = 8
+VAT_PERCENT = 10
 CANCEL_FEE_PERCENT = 10
 CANCEL_FEE_MIN = 20_000
 
